@@ -13,6 +13,13 @@ NeoA (NeoA.Club) is an anonymous mutual-help platform inspired by groups like Al
 
 The original infrastructure and repositories were lost. This repository is the starting point to bring NeoA back as a properly maintained open-source project: recovering the code from old backups, documenting it, and reopening it to contributors.
 
+## Public records
+
+- Project video (2016): https://vimeo.com/158766293
+- Facebook page: https://www.facebook.com/NeoABrasil/
+- Early crowdfunding page (Kickante, ended Feb/2016): https://www.kickante.com.br/vaquinha-online/neoa-rede-social-anonima-de-apoio-mutuo
+- Original website: neoa.club (offline today; archived snapshots may exist at https://web.archive.org/web/*/neoa.club)
+
 ## Contact
 
 Pablo Cruz — founder
